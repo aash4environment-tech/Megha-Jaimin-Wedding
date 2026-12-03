@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f0e4">
+<meta name="theme-color" content="#35101b">
 <title>Dr. Megha & Jaimin | Shubh Vivah</title>
 <style>
 :root{--ivory:#f8f4eb;--paper:#fffdf8;--gold:#b18a48;--gold2:#d8c18e;--ink:#43382c;--muted:#7d7060;--line:#e6dac2}
@@ -41,6 +41,106 @@ footer{text-align:center;padding:36px 20px 55px;color:var(--muted);border-top:1p
 
 
 .venue-qr{display:block;width:148px;height:148px;object-fit:contain;margin:18px auto 8px;padding:8px;background:#fff;border:1px solid var(--line)}
+
+
+.music-toggle{position:fixed;left:18px;bottom:18px;z-index:11;display:flex;align-items:center;gap:9px;border:1px solid #b18a48;background:#fffaf0;color:#70552d;padding:11px 16px;border-radius:999px;box-shadow:0 5px 18px #0002;font:600 14px Arial,sans-serif;cursor:pointer;min-height:46px}
+.music-toggle svg{width:18px;height:18px;fill:currentColor;flex:none}
+.music-toggle[aria-pressed="true"]{background:#b18a48;color:#fff}
+.music-toggle:focus-visible{outline:3px solid #d8c18e;outline-offset:3px}
+@media(max-width:650px){.music-toggle{left:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:11px 13px;font-size:13px;max-width:48vw}.whatsapp-share{bottom:calc(12px + env(safe-area-inset-bottom));max-width:48vw;padding:12px 13px}.whatsapp-share span{white-space:nowrap}}
+
+
+/* ROYAL WEDDING THEME — deep burgundy, antique gold and warm ivory */
+:root{
+ --ivory:#2b0d17;--paper:#fffaf0;--gold:#c49a45;--gold2:#e5c878;
+ --ink:#3a2020;--muted:#786451;--line:#d9bd7a;
+}
+body{
+ background:
+  radial-gradient(ellipse at 50% 0%,#6b2935 0%,#35101b 48%,#210911 100%);
+ color:var(--ink);
+}
+body:before{
+ opacity:.22;
+ background-image:
+  radial-gradient(circle at 25% 25%,#e5c878 0.8px,transparent 1px),
+  radial-gradient(circle at 75% 75%,#e5c878 0.7px,transparent 1px);
+ background-size:28px 28px,36px 36px;
+}
+header{
+ background:#2b0d17f2;
+ border-bottom:1px solid #c49a45;
+ box-shadow:0 5px 22px #14050b55;
+}
+.brand{color:#e5c878;letter-spacing:.2em}
+nav a{color:#f4e5c2}
+.lang{
+ border:1px solid #e5c878;background:#4a1925;color:#fff4dc;
+}
+.hero{padding-top:82px;padding-bottom:78px}
+.frame{
+ max-width:800px;padding:58px 28px;
+ border:2px solid #c49a45;
+ outline:1px solid #f0d995;
+ outline-offset:7px;
+ background:linear-gradient(145deg,#fffdf6f5,#f7ebd4f5);
+ box-shadow:0 22px 65px #13050b88;
+}
+.frame:before,.frame:after{
+ content:"❧";position:absolute;color:#b48735;font-size:38px;line-height:1;
+}
+.frame:before{top:12px;left:16px}
+.frame:after{bottom:12px;right:16px;transform:rotate(180deg)}
+.eyebrow{color:#9b702b;letter-spacing:.25em}
+.om{color:#a87a2f}
+.hero h1{color:#5a1c2a;text-shadow:0 1px #fff}
+.amp{color:#b48735}
+.date{color:#74583d}
+.ornament{color:#b48735}
+.btn{
+ border:1px solid #b48735;color:#fff7e5;
+ background:linear-gradient(135deg,#6a2433,#3b101d);
+ box-shadow:0 4px 12px #3b101d22;
+}
+.btn:hover{background:linear-gradient(135deg,#8a3542,#4b1424)}
+section{color:#f8edda}
+.section-title{color:#f0d28c;text-shadow:0 2px 8px #16060c}
+.sub{color:#e4d0aa}
+.intro p{color:#f7ead2}
+.person,.timebox,.event,.venue{
+ background:linear-gradient(145deg,#fffdf7,#f5e8ce);
+ border:1px solid #c49a45;
+ box-shadow:0 8px 24px #16060c30;
+ color:#3a2020;
+}
+.person h3,.timebox b,.event h3,.venue h3{color:#682335}
+.person small,.timebox span,.event p,.venue p{color:#786451}
+.heart,.tag{color:#b48735}
+.event:before{color:#c49a45}
+.gallery figure{background:#fffaf0;border:1px solid #c49a45;box-shadow:0 8px 24px #16060c35}
+.gallery figcaption{color:#786451}
+.venue-qr{border:2px solid #c49a45}
+.family{color:#f3dfb8}
+footer{color:#f0dfbd;border-top:1px solid #c49a45;background:#210911}
+footer .ornament{color:#e5c878}
+.whatsapp-share{
+ box-shadow:0 5px 20px #0006;border:1px solid #e5c878;
+}
+.music-toggle{
+ border:1px solid #e5c878;
+ background:linear-gradient(135deg,#f7e7bd,#d0a34c);
+ color:#401421;
+ box-shadow:0 5px 20px #0006;
+}
+.music-toggle[aria-pressed="true"]{
+ background:linear-gradient(135deg,#7b293a,#3b101d);
+ color:#fff1d2;border-color:#e5c878;
+}
+.music-toggle:focus-visible{outline:3px solid #f6df9c}
+@media(max-width:650px){
+ .frame{padding:46px 17px}
+ .hero{padding-top:62px;padding-bottom:60px}
+}
 
 </style>
 </head>
@@ -115,5 +215,25 @@ let gu=false;document.getElementById("langBtn").addEventListener("click",()=>{gu
 <a class="whatsapp-share" href="https://wa.me/?text=With%20the%20blessings%20of%20our%20elders%2C%20we%20warmly%20invite%20you%20to%20the%20wedding%20celebrations%20of%20Dr.%20Megha%20%26%20Jaimin.%5Cn%5CnWedding%3A%20Friday%2C%2029%20January%202027%5CnVenue%3A%20Motibag%20Party%20Plot%2C%20Godhra%2C%20Gujarat%5Cn%5CnCelebrations%3A%5Cn28%20Jan%3A%20Ganesh%20Sthapna%2010%3A20%20AM%20%28Residence%29%2C%20Mandap%20Muhurat%2012%3A15%20PM%2C%20Grahshanti%201%3A15%20PM%2C%20Pithi%204%3A00%20PM%2C%20Raas-Garba%207%3A30%20PM.%5Cn29%20Jan%3A%20Jaan%20Aagman%2011%3A00%20AM%2C%20Swadisht%20Bhojan%2011%3A30%20AM%20onwards%2C%20Hasta%20Melap%2012%3A15%20PM.%5Cn%5CnGanesh%20Sthapna%20address%3A%203%2C%20Vallabhnagar%2C%20Bhuravav%2C%20near%20Ankur%20School%2C%20Godhra.%5Cn%5CnYour%20presence%20and%20blessings%20will%20make%20our%20celebration%20special.%5Cn%E2%80%94%20The%20Patel%20Family" target="_blank" rel="noopener" aria-label="Share wedding invitation on WhatsApp">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.6 0 .28 5.32.28 11.85c0 2.09.55 4.13 1.6 5.93L.18 24l6.38-1.67a11.8 11.8 0 0 0 5.56 1.41h.01c6.53 0 11.85-5.32 11.85-11.85 0-3.17-1.23-6.15-3.46-8.41ZM12.13 21.7h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.79.99 1.01-3.69-.23-.38a9.78 9.78 0 0 1-1.5-5.19c0-5.43 4.43-9.86 9.87-9.86a9.8 9.8 0 0 1 6.98 2.89 9.8 9.8 0 0 1 2.88 6.98c0 5.44-4.43 9.87-9.85 9.87Zm5.41-7.39c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
 <span>Share on WhatsApp</span></a>
+
+<audio id="weddingMusic" preload="none" loop>
+ <source src="shehnai-soft-original.mp3" type="audio/mpeg">
+</audio>
+<button class="music-toggle" id="musicToggle" type="button" aria-label="Play soft Shehnai music" aria-pressed="false">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12zm-2.5-9.2v2.06a8 8 0 0 1 0 14.28v2.06a10 10 0 0 0 0-18.4z"/></svg>
+ <span id="musicLabel">Play Shehnai</span>
+</button>
+<script>
+const weddingMusic=document.getElementById('weddingMusic');
+const musicToggle=document.getElementById('musicToggle');
+const musicLabel=document.getElementById('musicLabel');
+musicToggle.addEventListener('click',async()=>{
+ if(weddingMusic.paused){
+  try{await weddingMusic.play();musicLabel.textContent='Pause music';musicToggle.setAttribute('aria-label','Pause soft Shehnai music');musicToggle.setAttribute('aria-pressed','true')}
+  catch(e){musicLabel.textContent='Tap to play';musicToggle.setAttribute('aria-label','Tap to play soft Shehnai music')}
+ }else{weddingMusic.pause();musicLabel.textContent='Play Shehnai';musicToggle.setAttribute('aria-label','Play soft Shehnai music');musicToggle.setAttribute('aria-pressed','false')}
+});
+weddingMusic.addEventListener('ended',()=>{musicLabel.textContent='Play Shehnai';musicToggle.setAttribute('aria-pressed','false')});
+</script>
 
 </body></html>
